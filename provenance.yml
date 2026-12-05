@@ -8,6 +8,9 @@ artifacts:
   a2a/idenfy-agent-card.json:
     method: unknown
     evidence: no authorship recorded
+  agent-payments/idenfy-agent-payments.yml:
+    method: unknown
+    evidence: no authorship recorded
   agentic-access/idenfy-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
@@ -16,6 +19,9 @@ artifacts:
     evidence: declared in the artifact
   authentication/idenfy-authentication.yml:
     method: searched
+    evidence: declared in the artifact
+  billing-api/idenfy-billing-api.yml:
+    method: derived
     evidence: declared in the artifact
   capabilities/idenfy-capability-edges.yml:
     method: unknown
@@ -63,6 +69,9 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-11-20.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-27.yml:
     method: unknown
     evidence: no authorship recorded
   hosts/idenfy-hosts.yml:
@@ -272,7 +281,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-13T214628.yml:
+  kin/checks-2026-11-28T064118.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -344,6 +353,12 @@ artifacts:
   kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-21T055149.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/idenfy-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -356,6 +371,9 @@ artifacts:
   llms/idenfy-llms.txt:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
+  marketplaces/idenfy-marketplaces.yml:
+    method: searched
+    evidence: declared in the artifact
   mcp/idenfy-mcp-tools.json:
     method: unknown
     evidence: no authorship recorded
@@ -481,27 +499,84 @@ artifacts:
   openapi/idenfy-webhooks-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  overlays/idenfy-age-estimation-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/idenfy-age-estimation-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/idenfy-aml-checks-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/idenfy-aml-monitorings-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/idenfy-aml-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/idenfy-bank-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/idenfy-bank-card-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/idenfy-bank-card-verification-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/idenfy-bank-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/idenfy-beneficiaries-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/idenfy-companies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/idenfy-face-auth-sessions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/idenfy-face-authentication-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/idenfy-gov-orders-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/idenfy-kyb-documents-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/idenfy-kyb-forms-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/idenfy-kyb-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/idenfy-kyb-questionnaires-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/idenfy-kyb-token-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/idenfy-kyc-blocklist-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/idenfy-kyc-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/idenfy-kyc-token-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/idenfy-kyc-verifications-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/idenfy-poa-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/idenfy-registry-center-checks-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/idenfy-sos-reports-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/idenfy-packages.yml:
     method: searched
     evidence: declared in the artifact
@@ -511,6 +586,9 @@ artifacts:
   plans/idenfy-price-estimates.yml:
     method: unknown
     evidence: no authorship recorded
+  price-history/idenfy-price-history.yml:
+    method: derived
+    evidence: declared in the artifact
   privacy/idenfy-privacy-policy.yml:
     method: harvested
     evidence: declared in the artifact
